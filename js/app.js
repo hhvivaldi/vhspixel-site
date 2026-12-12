@@ -5,7 +5,7 @@
     { img: 'ep30', mp4: '30-camaleon/ep30-camaleon.mp4', es: '¿Cómo dispara el camaleón la lengua?', pt: 'Como o camaleão dispara a língua?' },
     { img: 'ep29', mp4: '29-hielo/ep29-hielo.mp4', es: '¿Por qué flota el hielo?', pt: 'Por que o gelo boia?' },
     { img: 'ep28', mp4: '28-costra/ep28-costra.mp4', es: '¿Cómo se forma una costra?', pt: 'Como se forma uma casca de ferida?' },
-    { img: 'ep26', mp4: '26-hipo/26-hipo-vhs-pixel.mp4', es: '¿Qué es el hipo?', pt: 'O que é o soluço?' }
+    { img: 'ep27', mp4: '27-mentos-cola/ep27-mentos-cola.mp4', es: '¿Por qué explota la cola con Mentos?', pt: 'Por que a cola explode com Mentos?' }
   ];
   var lang = 'es';
   /* hero: tramo con la lengua en acción (ep30, 9 s a 13,5 s) en bucle */
@@ -143,6 +143,15 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
   onScroll();
+
+  var stk = document.getElementById('sticky'), hh = document.getElementById('inicio'), ec = document.getElementById('encarga');
+  function stkUpd() {
+    if (!stk) return;
+    var vh = window.innerHeight, past = hh && hh.getBoundingClientRect().bottom < vh * 0.4;
+    var r = ec ? ec.getBoundingClientRect() : null, inEnc = r && r.top < vh * 0.6 && r.bottom > vh * 0.2;
+    stk.classList.toggle('on', !!past && !inEnc);
+  }
+  window.addEventListener('scroll', stkUpd, { passive: true }); stkUpd();
 
   var links = [].slice.call(document.querySelectorAll('.nav a'));
   if ('IntersectionObserver' in window) {

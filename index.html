@@ -37,37 +37,66 @@
   </div>
   <nav class="nav" aria-label="Menú">
     <a href="#videos" data-pt="Vídeos">Vídeos</a>
-    <a href="#encarga" data-pt="Encomende">Encarga</a>
+    <a href="#fondos" data-pt="Fundos">Fondos</a>
+    <a href="#encarga" data-goatcounter-click="ir-encarga" data-pt="Encomende">Encarga</a>
     <a href="#curso" data-pt="Curso">Curso</a>
   </nav>
 </header>
 
 <main>
 <section class="hero world" id="inicio" data-bg="bg-hero">
-  <video id="heroVideo" muted loop playsinline autoplay preload="metadata" poster="img/ep30.png"
-    src="https://raw.githubusercontent.com/hhvivaldi/vhs-pixel-media/main/30-camaleon/ep30-camaleon.mp4"></video>
-  <div class="hero-shade" aria-hidden="true"></div>
-  <div class="hero-text">
+  <div class="hero-in">
+    <p class="offer" data-pt="VÍDEOS VERTICAIS EM PIXEL ART · ENCOMENDE O SEU">VÍDEOS VERTICALES EN PIXEL ART · ENCARGA EL TUYO</p>
     <h1 class="big-logo">VHS PIXEL</h1>
     <p class="tag" data-pt="O que ninguém vê, em 16 bits.">Lo que nadie ve, en 16 bits.</p>
-    <a class="btn" href="#encarga" data-pt="Encomende seu vídeo">Encarga tu vídeo</a>
+    <div class="phones" aria-label="Vídeos">
+      <div class="phone side l"><video muted loop playsinline autoplay preload="metadata" poster="img/ep29.png" src="https://raw.githubusercontent.com/hhvivaldi/vhs-pixel-media/main/29-hielo/ep29-hielo.mp4"></video></div>
+      <div class="phone mid"><video id="heroVideo" muted loop playsinline autoplay preload="metadata" poster="img/ep30.png" src="https://raw.githubusercontent.com/hhvivaldi/vhs-pixel-media/main/30-camaleon/ep30-camaleon.mp4"></video><span class="chip" data-pt="&#9654; assista até o fim">&#9654; mira hasta el final</span></div>
+      <div class="phone side r"><video muted loop playsinline autoplay preload="metadata" poster="img/ep28.png" src="https://raw.githubusercontent.com/hhvivaldi/vhs-pixel-media/main/28-costra/ep28-costra.mp4"></video></div>
+    </div>
+    <ul class="hud" aria-label="Datos">
+      <li><b data-pt="1 vídeo novo">1 vídeo nuevo</b><span data-pt="todo dia">cada día</span></li>
+      <li><b>9:16</b><span data-pt="formato vertical">formato vertical</span></li>
+      <li><b>20-30 s</b><span data-pt="por vídeo">por vídeo</span></li>
+      <li><b>ES / PT</b><span data-pt="idiomas">idiomas</span></li>
+    </ul>
+    <a class="btn" href="#encarga" data-goatcounter-click="ir-encarga" data-pt="Encomende seu vídeo">Encarga tu vídeo</a>
   </div>
   <a class="down" href="#videos" aria-label="Bajar" data-pt-label="Descer">&#9660;</a>
 </section>
 
+<div class="ticker" aria-hidden="true"><div class="tk-track"><span data-pt="POR QUE O GELO BOIA?">¿POR QUÉ FLOTA EL HIELO?</span><span data-pt="O CAMALEÃO">EL CAMALEÓN</span><span data-pt="A CASCA DE FERIDA">LA COSTRA</span><span data-pt="O SOLUÇO">EL HIPO</span><span data-pt="MENTOS E COLA">MENTOS Y COLA</span><span data-pt="O FREIO DO ELEVADOR">EL FRENO DEL ASCENSOR</span><span data-pt="O FÓSFORO">LA CERILLA</span><span data-pt="O ALTO-FALANTE">EL ALTAVOZ</span><span data-pt="O LAGARTO GECKO">EL GECKO</span><span data-pt="O RAIO">EL RAYO</span><span data-pt="A PIPOCA">LAS PALOMITAS</span><span data-pt="A TATUAGEM">EL TATUAJE</span><span data-pt="O PÉ DORMINDO">EL PIE DORMIDO</span><span data-pt="O HEMATOMA">EL MORATÓN</span><span data-pt="OS DEDOS ENRUGADOS">LOS DEDOS ARRUGADOS</span><span data-pt="O MOSQUITO">EL MOSQUITO</span><span data-pt="POR QUE O GELO BOIA?">¿POR QUÉ FLOTA EL HIELO?</span><span data-pt="O CAMALEÃO">EL CAMALEÓN</span><span data-pt="A CASCA DE FERIDA">LA COSTRA</span><span data-pt="O SOLUÇO">EL HIPO</span><span data-pt="MENTOS E COLA">MENTOS Y COLA</span><span data-pt="O FREIO DO ELEVADOR">EL FRENO DEL ASCENSOR</span><span data-pt="O FÓSFORO">LA CERILLA</span><span data-pt="O ALTO-FALANTE">EL ALTAVOZ</span><span data-pt="O LAGARTO GECKO">EL GECKO</span><span data-pt="O RAIO">EL RAYO</span><span data-pt="A PIPOCA">LAS PALOMITAS</span><span data-pt="A TATUAGEM">EL TATUAJE</span><span data-pt="O PÉ DORMINDO">EL PIE DORMIDO</span><span data-pt="O HEMATOMA">EL MORATÓN</span><span data-pt="OS DEDOS ENRUGADOS">LOS DEDOS ARRUGADOS</span><span data-pt="O MOSQUITO">EL MOSQUITO</span></div></div>
+
 <section class="reels world" id="videos" data-bg="bg-videos" aria-label="Vídeos">
-  <p class="lvl" data-pt="FASE 1/3">NIVEL 1/3</p>
+  <p class="lvl" data-pt="FASE 1/4">NIVEL 1/4</p>
   <h2 class="big" data-pt="Escolha um vídeo">Elige un vídeo</h2>
   <p class="line" data-pt="Toque para ouvir a música.">Toca para oír la música.</p>
   <div class="grid" id="grid"></div>
-  <a class="down" href="#encarga" aria-label="Bajar" data-pt-label="Descer">&#9660;</a>
+  <a class="down" href="#fondos" aria-label="Bajar" data-pt-label="Descer">&#9660;</a>
+</section>
+
+<section class="fondos world" id="fondos" data-bg="bg-videos" aria-label="Fondos">
+  <p class="lvl" data-pt="FASE 2/4">NIVEL 2/4</p>
+  <h2 class="big" data-pt="Fundos grátis">Fondos gratis</h2>
+  <p class="line" data-pt="Para o seu celular, sem cadastro.">Para tu móvil, sin registro.</p>
+  <div class="fgrid"><figure class="fd"><img src="img/fondos/th-camaleon.png" width="270" height="480" loading="lazy" alt="Fondo de pantalla: Camaleón"><figcaption data-pt="Camaleão">Camaleón</figcaption><a class="btn" href="img/fondos/fondo-camaleon.png" download="vhspixel-fondo-camaleon.png" data-goatcounter-click="fondo-ep30" data-goatcounter-title="Fondo Camaleón" data-pt="Baixar">Descargar</a></figure><figure class="fd"><img src="img/fondos/th-hielo.png" width="270" height="480" loading="lazy" alt="Fondo de pantalla: Hielo"><figcaption data-pt="Gelo">Hielo</figcaption><a class="btn" href="img/fondos/fondo-hielo.png" download="vhspixel-fondo-hielo.png" data-goatcounter-click="fondo-ep29" data-goatcounter-title="Fondo Hielo" data-pt="Baixar">Descargar</a></figure><figure class="fd"><img src="img/fondos/th-costra.png" width="270" height="480" loading="lazy" alt="Fondo de pantalla: Costra"><figcaption data-pt="Casca de ferida">Costra</figcaption><a class="btn" href="img/fondos/fondo-costra.png" download="vhspixel-fondo-costra.png" data-goatcounter-click="fondo-ep28" data-goatcounter-title="Fondo Costra" data-pt="Baixar">Descargar</a></figure><figure class="fd"><img src="img/fondos/th-mentos.png" width="270" height="480" loading="lazy" alt="Fondo de pantalla: Mentos y cola"><figcaption data-pt="Mentos e cola">Mentos y cola</figcaption><a class="btn" href="img/fondos/fondo-mentos.png" download="vhspixel-fondo-mentos.png" data-goatcounter-click="fondo-ep27" data-goatcounter-title="Fondo Mentos y cola" data-pt="Baixar">Descargar</a></figure></div>
+  <p class="fnote"><a class="btn alt" href="#encarga" data-goatcounter-click="ir-encarga" data-pt="Tem uma marca ou escola? Encomende o seu">¿Tienes una marca o escuela? Encarga el tuyo</a></p>
 </section>
 
 <section class="who world" id="encarga" data-bg="bg-encarga">
-  <p class="lvl" data-pt="FASE 2/3">NIVEL 2/3</p>
+  <p class="lvl" data-pt="FASE 3/4">NIVEL 3/4</p>
   <h2 class="big" data-pt="Seu vídeo">Tu vídeo</h2>
   <div class="panel">
     <p data-pt="Para marcas, museus, escolas e apps que querem explicar algo e que as pessoas vejam até o fim.">Para marcas, museos, escuelas y apps que quieren explicar algo y que la gente lo vea hasta el final.</p>
+    <div class="steps">
+      <h3 class="sub" data-pt="Como pedir seu vídeo">Cómo pedir tu vídeo</h3>
+      <ol>
+        <li><b>1</b><div><strong data-pt="Conte o que explicar">Cuéntanos qué explicar</strong><span data-pt="Um tema, um produto ou uma ideia. Em poucas linhas.">Un tema, un producto o una idea. En pocas líneas.</span></div></li>
+        <li><b>2</b><div><strong data-pt="Respondemos com proposta">Respondemos con propuesta</strong><span data-pt="Você recebe a proposta com o que inclui e o prazo, antes de pagar nada.">Recibes la propuesta con lo que incluye y el plazo, antes de pagar nada.</span></div></li>
+        <li><b>3</b><div><strong data-pt="Roteiro e revisões">Guion y revisiones</strong><span data-pt="Você aprova o roteiro e depois revisa o vídeo.">Apruebas el guion y después revisas el vídeo.</span></div></li>
+        <li><b>4</b><div><strong data-pt="Recebe o vídeo">Recibes el vídeo</strong><span data-pt="Vertical, em 9:16, pronto para suas redes.">Vertical, en 9:16, listo para tus redes.</span></div></li>
+      </ol>
+    </div>
     <form id="encargo" class="enc" novalidate>
       <label><span data-pt="Nome">Nombre</span><input name="nombre" type="text" autocomplete="name" required maxlength="80"></label>
       <label><span data-pt="E-mail">Correo</span><input name="email" type="email" autocomplete="email" required maxlength="120"></label>
@@ -81,12 +110,19 @@
       <p class="enc-msg" role="status" aria-live="polite"></p>
     </form>
     <div class="enc-ok" hidden><h3 data-pt="Recebido! Respondemos em 1 dia útil a partir de contato@vhspixel.com.">¡Recibido! Te respondemos en 1 día laborable desde contato@vhspixel.com.</h3></div>
+    <div class="faq">
+      <h3 class="sub" data-pt="Perguntas frequentes">Preguntas frecuentes</h3>
+      <details><summary data-pt="Quanto demora?">¿Cuánto tarda?</summary><p data-pt="O prazo vem na proposta e conta a partir do roteiro aprovado.">El plazo viene en la propuesta y cuenta desde el guion aprobado.</p></details>
+      <details><summary data-pt="Posso pedir mudanças?">¿Puedo pedir cambios?</summary><p data-pt="Sim: o contrato inclui 2 rodadas de revisão do vídeo.">Sí: el contrato incluye 2 rondas de revisión del vídeo.</p></details>
+      <details><summary data-pt="De quem são os direitos?">¿De quién son los derechos?</summary><p data-pt="Você recebe uma licença de uso não exclusiva (por padrão, 12 meses, nos seus canais). A autoria continua sendo do estúdio.">Recibes una licencia de uso no exclusiva (por defecto, 12 meses, en tus canales). La autoría sigue siendo del estudio.</p></details>
+      <details><summary data-pt="Em que idioma?">¿En qué idioma?</summary><p data-pt="Espanhol e português.">Español y portugués.</p></details>
+    </div>
     <p class="proof" data-pt="12.600 seguidores no TikTok · Reels de até 40 mil visualizações">12.600 seguidores en TikTok · Reels de hasta 40 mil visualizaciones</p>
   </div>
   <a class="down" href="#curso" aria-label="Bajar" data-pt-label="Descer">&#9660;</a>
 </section>
 <section class="kit world" id="curso" data-bg="bg-curso">
-  <p class="lvl" data-pt="FASE 3/3">NIVEL 3/3</p>
+  <p class="lvl" data-pt="FASE 4/4">NIVEL 4/4</p>
   <h2 class="big" data-pt="Aprenda a fazer vídeos assim">Aprende a hacer vídeos así</h2>
   <p class="kit-sub" data-pt="Curso em preparação: avisamos você primeiro.">Curso en preparación: te avisamos el primero.</p>
 <div class="kit-form panel">
@@ -155,6 +191,7 @@
     <a href="privacidad.html" data-pt="Privacidade" data-href-pt="privacidad.html">Privacidad</a>
   </p>
 </footer>
+<div class="sticky" id="sticky"><span data-pt="Seu vídeo em pixel art">Tu vídeo en pixel art</span><a class="btn" href="#encarga" data-goatcounter-click="ir-encarga" data-pt="Encomendar">Encargar</a></div>
 <script src="js/app.js"></script>
 </body>
 </html>
