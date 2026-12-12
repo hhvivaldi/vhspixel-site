@@ -64,3 +64,71 @@ footer p{margin:8px 0}
 .kit-form .btn{cursor:pointer;font-family:"Press Start 2P",monospace}
 @media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr);gap:28px 20px}.hero-text{padding-bottom:12vh}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ===== v4: mundos con fondo vivo ===== */
+html{scroll-padding-top:84px}
+body{background:#0b0f16}
+.world{position:relative;max-width:none;margin:0;padding:96px 18px 80px;text-align:center}
+.wbg{position:absolute;left:0;right:0;top:-16px;bottom:0;z-index:-2;overflow:hidden;max-width:none;margin:0;clip-path:polygon(0% 16px,10% 16px,10% 28px,20% 28px,20% 20px,30% 20px,30% 32px,40% 32px,40% 24px,50% 24px,50% 16px,60% 16px,60% 28px,70% 28px,70% 22px,80% 22px,80% 32px,90% 32px,90% 20px,100% 20px,100% 100%,0 100%)}
+.wbg i{position:absolute;left:0;right:0;top:-70px;bottom:-70px;background-size:cover;background-position:center;image-rendering:pixelated;transform:translate3d(0,var(--py,0px),0);will-change:transform}
+.wbg::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(11,15,22,.35),rgba(11,15,22,.08) 40%,rgba(11,15,22,.45)),repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px)}
+[data-bg=bg-hero] .wbg i{background-image:url(../img/bg-hero.png)}
+[data-bg=bg-videos] .wbg i{background-image:url(../img/bg-videos.png)}
+[data-bg=bg-encarga] .wbg i{background-image:url(../img/bg-encarga.png)}
+[data-bg=bg-curso] .wbg i{background-image:url(../img/bg-curso.png)}
+.hero.world{padding:0;background:none;height:100vh;height:100svh;min-height:560px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.hero.world .wbg{top:0;clip-path:none}
+.hero video{top:64px;height:calc(100% - 64px);max-width:none}
+.hero-text{padding:0 22px 72px}
+.hero .down{position:absolute;left:0;right:0;bottom:14px;z-index:3}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.crt{position:fixed;inset:0;z-index:60;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.45) 100%),repeating-linear-gradient(0deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px)}
+.crt::after{content:"";position:absolute;inset:0;background:url(../img/noise.png);image-rendering:pixelated;opacity:.07;animation:noise .8s steps(4) infinite}
+@keyframes noise{0%{background-position:0 0}25%{background-position:-32px 20px}50%{background-position:24px -40px}75%{background-position:-16px 36px}100%{background-position:0 0}}
+.top{position:fixed;top:0;left:0;right:0;z-index:70;padding:0;background:rgba(11,15,22,.94);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;background:linear-gradient(90deg,var(--red) 0 20%,var(--orange) 0 40%,var(--yellow) 0 60%,var(--green) 0 80%,var(--blue) 0)}
+.top-row{display:flex;justify-content:space-between;align-items:center;width:100%;padding:8px 12px 2px}
+.logo{text-decoration:none;font-size:12px}
+.lang button{padding:6px 8px;font-size:9px}
+.nav{display:flex;width:100%;padding:0 4px 4px}
+.nav a{flex:1;text-align:center;font:8px/1 "Press Start 2P",monospace;color:var(--txt);text-decoration:none;padding:10px 2px;border-bottom:3px solid transparent;text-transform:uppercase}
+.nav a.on{color:var(--amber);border-bottom-color:var(--amber)}
+.nav a:hover,.nav a:focus-visible{color:var(--amber);outline:none}
+@media(min-width:760px){.top{padding:6px 24px}.top-row{display:contents}.logo{order:1;font-size:14px}.nav{order:2;width:auto;gap:8px;padding:0}.nav a{font-size:10px;padding:10px 14px}.lang{order:3}}
+.world .lvl{display:inline-block;margin:0 0 18px;font:9px/1 "Press Start 2P",monospace;color:var(--bg);background:var(--amber);padding:8px 10px;box-shadow:3px 3px 0 var(--red)}
+.big{font:clamp(18px,5.6vw,32px)/1.4 "Press Start 2P",monospace;color:#fff;margin:0 0 14px;text-shadow:3px 3px 0 #000,5px 5px 0 var(--red);text-wrap:balance}
+.line{margin:0 0 34px;color:#fff;text-shadow:2px 2px 0 #000}
+.kit h2,.kit-sub{text-shadow:2px 2px 0 #000}
+.kit h2{color:var(--amber)}
+.kit-sub{color:#e8e2d2}
+.panel{background:rgba(11,15,22,.9);border:3px solid var(--amber);box-shadow:6px 6px 0 var(--blue);padding:26px 20px;max-width:520px;margin:0 auto}
+.kit-form.panel{max-width:460px}
+.panel p{margin:0 0 26px}
+.panel .proof{margin:26px 0 0;font-size:17px;color:var(--green)}
+.who .panel>p:first-child{font-size:clamp(19px,4vw,24px);color:#fff}
+.course .panel .kit-sub{margin-bottom:22px}
+.reels .grid{max-width:1100px;margin:0 auto}
+.reels{padding-top:104px}
+.down{display:block;margin:46px auto 0;width:48px;text-align:center;font:18px/1 "Press Start 2P",monospace;color:var(--amber);text-decoration:none;text-shadow:2px 2px 0 #000;animation:bob 1.2s steps(2) infinite}
+.down:hover,.down:focus-visible{color:#fff;outline:none}
+@keyframes bob{0%{transform:translateY(0)}100%{transform:translateY(8px)}}
+footer{position:relative;background:#0b0f16;border-top:4px solid var(--amber)}
+@media(prefers-reduced-motion:reduce){.crt::after,.down{animation:none}.wbg i{transform:none;will-change:auto}html{scroll-behavior:auto}}
+.world h2.big{font-size:clamp(16px,5vw,28px);line-height:1.5;color:#fff;text-shadow:3px 3px 0 #000,-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000}
+.course h2.big{margin-bottom:26px}
+.world .kit h2,.kit h2{text-shadow:3px 3px 0 #000,-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000}
+.enc{display:flex;flex-direction:column;gap:14px;text-align:left}
+.enc label{display:flex;flex-direction:column;gap:6px;font-size:16px;color:#e8e2d2}
+.enc input[type=text],.enc input[type=email],.enc textarea{font:18px system-ui,sans-serif;padding:14px;background:var(--bg2);color:#fff;border:3px solid #34405a;border-radius:0;width:100%}
+.enc input:focus,.enc textarea:focus{outline:none;border-color:var(--amber)}
+.enc .consent{flex-direction:row}
+.enc .btn{cursor:pointer;font-family:"Press Start 2P",monospace;width:calc(100% - 6px)}
+.enc .btn:disabled{opacity:.7;cursor:wait}
+.enc .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.panel .enc-msg{margin:0;min-height:1.2em;font-size:15px;color:var(--orange)}
+.enc-ok h3{font:13px/1.8 "Press Start 2P",monospace;color:var(--green);margin:0}
+.panel .enc+.proof{margin-top:22px}
+@media(max-width:340px){.enc .btn{font-size:11px}}
+
+.top{background:#0b0f16!important}
+.world:not(.hero){scroll-margin-top:0}
