@@ -194,3 +194,6 @@ footer{position:relative;background:#0b0f16;border-top:4px solid var(--amber)}
 .fd .btn{padding:12px 10px;font-size:9px;box-shadow:3px 3px 0 var(--red)}
 .btn.alt{font-size:10px;padding:14px 12px}
 .fnote{margin:0}
+
+.reels .grid>.ep:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 8px);margin:0 auto}
+@media(min-width:760px){.reels .grid{grid-template-columns:repeat(5,1fr);max-width:1180px}.reels .grid>.ep:last-child:nth-child(odd){grid-column:auto;width:auto;margin:0}}

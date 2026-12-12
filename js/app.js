@@ -2,21 +2,13 @@
   var ENCARGO_URL = 'https://script.google.com/macros/s/AKfycbwsKQpXPkgI2Ef9eZtnxCMMx4u0WKktK_F8imRlYBqwLN-BE_fzkC3ll0QFMiyYrnNN/exec';
   var RAW = 'https://raw.githubusercontent.com/hhvivaldi/vhs-pixel-media/main/';
   var EPS = [
-    { img: 'ep30', mp4: '30-camaleon/ep30-camaleon.mp4', es: '¿Cómo dispara el camaleón la lengua?', pt: 'Como o camaleão dispara a língua?' },
-    { img: 'ep29', mp4: '29-hielo/ep29-hielo.mp4', es: '¿Por qué flota el hielo?', pt: 'Por que o gelo boia?' },
-    { img: 'ep28', mp4: '28-costra/ep28-costra.mp4', es: '¿Cómo se forma una costra?', pt: 'Como se forma uma casca de ferida?' },
-    { img: 'ep27', mp4: '27-mentos-cola/ep27-mentos-cola.mp4', es: '¿Por qué explota la cola con Mentos?', pt: 'Por que a cola explode com Mentos?' }
+    { img: 'ep35', mp4: 'video/ep35.mp4', es: '¿Cómo brilla una luciérnaga?', pt: 'Como o vaga-lume brilha?' },
+    { img: 'ep34', mp4: 'video/ep34.mp4', es: '¿Por qué se nos pone la piel de gallina?', pt: 'Por que a pele fica arrepiada?' },
+    { img: 'ep33', mp4: 'video/ep33.mp4', es: '¿Por qué nos hace llorar la cebolla?', pt: 'Por que a cebola faz a gente chorar?' },
+    { img: 'ep32', mp4: 'video/ep32.mp4', es: '¿Cómo calienta el microondas?', pt: 'Como o micro-ondas esquenta?' },
+    { img: 'ep31', mp4: 'video/ep31.mp4', es: '¿Por qué se tapan los oídos en el avión?', pt: 'Por que os ouvidos tampam no avião?' }
   ];
   var lang = 'es';
-  /* hero: tramo con la lengua en acción (ep30, 9 s a 13,5 s) en bucle */
-  var hv = document.getElementById('heroVideo'), HS = 9, HE = 13.5;
-  if (hv) {
-    hv.removeAttribute('loop'); hv.preload = 'metadata';
-    var seek = function () { try { hv.currentTime = HS; } catch (e) {} };
-    if (hv.readyState >= 1) seek(); else hv.addEventListener('loadedmetadata', seek, { once: true });
-    hv.addEventListener('timeupdate', function () { if (hv.currentTime >= HE || hv.currentTime < HS - 0.5) { hv.currentTime = HS; hv.play().catch(function () {}); } });
-    hv.addEventListener('ended', function () { hv.currentTime = HS; hv.play().catch(function () {}); });
-  }
   var grid = document.getElementById('grid');
   var vids = [];
 
@@ -25,7 +17,7 @@
     var fr = document.createElement('div'); fr.className = 'frame';
     var v = document.createElement('video');
     v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'metadata'; v.poster = 'img/' + e.img + '.png';
-    v.src = RAW + e.mp4;
+    v.src = e.mp4;
     var s = document.createElement('span'); s.className = 'snd'; s.textContent = '\u266A';
     fr.appendChild(v); fr.appendChild(s);
     var h = document.createElement('h3'); e.h = h;
