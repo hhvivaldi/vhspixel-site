@@ -1,0 +1,20 @@
+.gtitle{font:clamp(15px,4.6vw,26px)/1.5 "Press Start 2P",monospace;color:#fff;margin:0 0 16px;text-shadow:3px 3px 0 #000,5px 5px 0 var(--red);text-wrap:balance}
+.gsub{font-size:clamp(17px,3.6vw,21px);line-height:1.5;color:#fff;text-shadow:2px 2px 0 #000;max-width:34em;margin:0 auto 22px}
+.phones.one .phone.mid{width:min(52vw,250px)}@media(min-width:760px){.phones.one .phone.mid{width:190px}}
+.gcap{font-size:15px;color:#e8e2d2;text-shadow:2px 2px 0 #000;margin:0 0 20px}
+.gnote{font-size:15px;line-height:1.5;color:#e8e2d2;text-shadow:2px 2px 0 #000;max-width:30em;margin:22px auto 0}
+.gp{text-align:left;max-width:560px}
+.gp>p:first-child{font-size:18px;color:#e8e2d2}
+.glist{list-style:none;margin:0 0 22px;padding:0;display:flex;flex-direction:column;gap:12px}
+.glist li{position:relative;padding-left:26px;font-size:17px;line-height:1.45;color:#e8e2d2}
+.glist li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;background:var(--amber);box-shadow:2px 2px 0 var(--red)}
+.glist li b{color:#fff}
+.gp .gnote2{font-size:16px;color:#c9c3b3;margin:0}
+.price{text-align:center;margin:0 0 26px}
+.price b{display:block;font:clamp(32px,10vw,52px)/1.2 "Press Start 2P",monospace;color:var(--amber);text-shadow:3px 3px 0 var(--red)}
+.price span{font-size:16px;color:#e8e2d2}
+.gp .faq a{color:var(--amber)}
+.gsec+.gsec{padding-top:80px}
+#lista .kit-sub{margin-bottom:24px}
+.fine{font-size:13px;color:#8e8a7e}
+.kit-form .consent{font-size:14px}
