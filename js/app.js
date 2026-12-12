@@ -64,7 +64,7 @@
     document.querySelectorAll('a.mail').forEach(function (a) { a.href = href; });
     var hl = document.querySelector('#encargo [name=idioma]'); if (hl) hl.value = l;
     var sb = document.querySelector('#encargo button[type=submit]'); if (sb && !sb.disabled) sb.textContent = l === 'pt' ? 'Enviar pedido' : 'Enviar encargo';
-    document.querySelectorAll('footer a[data-pt]').forEach(function (a) { a.href = 'privacidad.html' + (l === 'pt' ? '#pt' : ''); });
+    document.querySelectorAll('footer a[data-href-pt]').forEach(function (a) { a.href = 'privacidad.html' + (l === 'pt' ? '#pt' : ''); });
     document.querySelectorAll('[data-pt-label]').forEach(function (el) {
       if (el.dataset.lblEs === undefined) el.dataset.lblEs = el.getAttribute('aria-label');
       el.setAttribute('aria-label', l === 'pt' ? el.dataset.ptLabel : el.dataset.lblEs);
