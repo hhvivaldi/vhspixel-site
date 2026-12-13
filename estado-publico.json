@@ -1,0 +1,113 @@
+{
+ "v": 1,
+ "gerado": "2026-12-25T12:38:22+01:00",
+ "movimento": "2026-12-25T12:36:45+01:00",
+ "trabalhando": 9,
+ "ep": "48",
+ "sala": {
+  "ativa": false,
+  "pessoas": []
+ },
+ "equipe": [
+  {
+   "k": "produtor",
+   "estado": "Livre",
+   "atividade": ""
+  },
+  {
+   "k": "diretor",
+   "estado": "Trabalhando",
+   "atividade": "direcao"
+  },
+  {
+   "k": "roteirista",
+   "estado": "Trabalhando",
+   "atividade": "roteiro"
+  },
+  {
+   "k": "pesquisador-referencias",
+   "estado": "Trabalhando",
+   "atividade": "pesquisa"
+  },
+  {
+   "k": "autor",
+   "estado": "Trabalhando",
+   "atividade": "arte"
+  },
+  {
+   "k": "reserva",
+   "estado": "Livre",
+   "atividade": ""
+  },
+  {
+   "k": "compositor",
+   "estado": "Livre",
+   "atividade": ""
+  },
+  {
+   "k": "finalizador",
+   "estado": "Livre",
+   "atividade": ""
+  },
+  {
+   "k": "revisor",
+   "estado": "Livre",
+   "atividade": ""
+  },
+  {
+   "k": "social-media",
+   "estado": "Trabalhando",
+   "atividade": "redes"
+  },
+  {
+   "k": "comercial",
+   "estado": "Trabalhando",
+   "atividade": "comercial"
+  },
+  {
+   "k": "web-produtos",
+   "estado": "Livre",
+   "atividade": ""
+  },
+  {
+   "k": "marketing",
+   "estado": "Livre",
+   "atividade": ""
+  },
+  {
+   "k": "cacadora-produtos",
+   "estado": "Livre",
+   "atividade": ""
+  },
+  {
+   "k": "pesquisador-visual",
+   "estado": "Livre",
+   "atividade": ""
+  },
+  {
+   "k": "especialista-convidado",
+   "estado": "Trabalhando",
+   "atividade": "pesquisa"
+  },
+  {
+   "k": "espectador-lucas",
+   "estado": "Trabalhando",
+   "atividade": "teste"
+  },
+  {
+   "k": "espectador-marina",
+   "estado": "Livre",
+   "atividade": ""
+  },
+  {
+   "k": "espectador-carlos",
+   "estado": "Livre",
+   "atividade": ""
+  },
+  {
+   "k": "espectador-bia",
+   "estado": "Trabalhando",
+   "atividade": "teste"
+  }
+ ]
+}
