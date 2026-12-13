@@ -4,196 +4,201 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VHS Pixel · Lo que nadie ve, en 16 bits</title>
-<meta name="description" content="Vídeos verticales en pixel art de 16 bits que explican lo que nadie ve. Encarga el tuyo.">
-<meta name="theme-color" content="#10151d">
+<meta name="description" content="Ciencia escondida en las cosas de todos los días, en vídeos de pixel art de 16 bits. Mira el mural, síguenos o encarga el tuyo.">
+<meta name="theme-color" content="#090d1a">
 <link rel="canonical" href="https://vhspixel.com/">
-<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="VHS Pixel">
 <meta property="og:title" content="VHS Pixel · Lo que nadie ve, en 16 bits">
-<meta property="og:description" content="Vídeos verticales en pixel art de 16 bits que explican lo que nadie ve. Encarga el tuyo.">
+<meta property="og:description" content="Ciencia escondida en las cosas de todos los días, en vídeos de pixel art de 16 bits.">
 <meta property="og:url" content="https://vhspixel.com/">
 <meta property="og:image" content="https://vhspixel.com/img/ep34.png">
-<meta property="og:image:width" content="270">
-<meta property="og:image:height" content="480">
-<meta name="twitter:card" content="summary">
-<link rel="preload" as="image" href="img/bg-hero.png">
-<link rel="stylesheet" href="css/style.css">
-<script data-goatcounter="https://vhspixel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="preload" href="/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-
-<canvas id="fx" aria-hidden="true"></canvas>
-<div class="crt" aria-hidden="true"></div>
+<a class="skip" href="#mural" data-pt="Ir para os vídeos">Ir a los vídeos</a>
 <header class="top">
-  <div class="top-row">
-    <a class="logo" href="#inicio">VHS PIXEL</a>
-    <div class="lang" role="group" aria-label="Idioma">
-      <button type="button" data-lang="es" aria-pressed="true">ES</button>
-      <button type="button" data-lang="pt" aria-pressed="false">PT</button>
-    </div>
-  </div>
+  <a class="logo" href="#inicio" aria-label="VHS Pixel"><i aria-hidden="true"></i>VHS&nbsp;PIXEL</a>
   <nav class="nav" aria-label="Menú">
-    <a href="#videos" data-pt="Vídeos">Vídeos</a>
-    <a href="#fondos" data-pt="Fundos">Fondos</a>
-    <a href="#encarga" data-goatcounter-click="ir-encarga" data-pt="Encomende">Encarga</a>
-    <a href="#curso" data-pt="Curso">Curso</a>
-    <a href="guia/" data-pt="Guia">Guía</a>
+    <a href="#por-que" data-pt="Por quê">Por qué</a>
+    <a href="#como" data-pt="Como">Cómo</a>
+    <a href="#haz" data-pt="Faça o seu">Haz el tuyo</a>
+    <a href="#encargos" data-pt="Encomendas">Encargos</a>
   </nav>
+  <div class="lang" role="group" aria-label="Idioma">
+    <button type="button" data-lang="es" aria-pressed="true">ES</button>
+    <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+  </div>
+  <a class="top-cta" href="#encargos" data-pt="Encomende o seu">Encarga el tuyo</a>
 </header>
 
-<main>
-<section class="hero world" id="inicio" data-bg="bg-hero">
-  <div class="hero-in">
-    <p class="offer" data-pt="VÍDEOS VERTICAIS EM PIXEL ART · ENCOMENDE O SEU">VÍDEOS VERTICALES EN PIXEL ART · ENCARGA EL TUYO</p>
-    <h1 class="big-logo">VHS PIXEL</h1>
-    <p class="tag" data-pt="O que ninguém vê, em 16 bits.">Lo que nadie ve, en 16 bits.</p>
-    <div class="phones" aria-label="Vídeos">
-      <div class="phone side l"><video muted loop playsinline autoplay preload="metadata" poster="img/ep33.png" src="video/ep33.mp4"></video></div>
-      <div class="phone mid"><video muted loop playsinline autoplay preload="metadata" poster="img/ep35.png" src="video/ep35.mp4"></video><span class="chip" data-pt="&#9654; assista até o fim">&#9654; mira hasta el final</span></div>
-      <div class="phone side r"><video muted loop playsinline autoplay preload="metadata" poster="img/ep34.png" src="video/ep34.mp4"></video></div>
-    </div>
-    <ul class="hud" aria-label="Datos">
-      <li><b data-pt="1 vídeo novo">1 vídeo nuevo</b><span data-pt="todo dia">cada día</span></li>
-      <li><b>9:16</b><span data-pt="formato vertical">formato vertical</span></li>
-      <li><b>20-30 s</b><span data-pt="por vídeo">por vídeo</span></li>
-      <li><b>ES / PT</b><span data-pt="idiomas">idiomas</span></li>
-    </ul>
-    <a class="btn" href="#encarga" data-goatcounter-click="ir-encarga" data-pt="Encomende seu vídeo">Encarga tu vídeo</a>
+<main id="inicio">
+<section class="controls" aria-label="Filtros">
+  <div class="pills" id="f-topic" role="group" aria-label="Tema">
+    <button type="button" data-t="all" aria-pressed="true" data-pt="Todos">Todos</button>
+    <button type="button" data-t="body" aria-pressed="false" data-pt="Seu corpo">Tu cuerpo</button>
+    <button type="button" data-t="things" aria-pressed="false" data-pt="Objetos">Objetos</button>
+    <button type="button" data-t="nature" aria-pressed="false" data-pt="Natureza">Naturaleza</button>
   </div>
-  <a class="down" href="#videos" aria-label="Bajar" data-pt-label="Descer">&#9660;</a>
-</section>
-
-<div class="ticker" aria-hidden="true"><div class="tk-track"><span data-pt="COMO O VAGALUME BRILHA?">¿CÓMO BRILLA LA LUCIÉRNAGA?</span><span data-pt="A PELE ARREPIADA">LA PIEL DE GALLINA</span><span data-pt="POR QUE A CEBOLA FAZ CHORAR">POR QUÉ LLORA LA CEBOLLA</span><span data-pt="O MICRO-ONDAS">EL MICROONDAS</span><span data-pt="OUVIDOS NO AVIÃO">OÍDOS EN EL AVIÓN</span><span data-pt="POR QUE O GELO BOIA?">¿POR QUÉ FLOTA EL HIELO?</span><span data-pt="O CAMALEÃO">EL CAMALEÓN</span><span data-pt="A CASCA DE FERIDA">LA COSTRA</span><span data-pt="O SOLUÇO">EL HIPO</span><span data-pt="MENTOS E COLA">MENTOS Y COLA</span><span data-pt="O FREIO DO ELEVADOR">EL FRENO DEL ASCENSOR</span><span data-pt="O FÓSFORO">LA CERILLA</span><span data-pt="O ALTO-FALANTE">EL ALTAVOZ</span><span data-pt="O LAGARTO GECKO">EL GECKO</span><span data-pt="O RAIO">EL RAYO</span><span data-pt="A PIPOCA">LAS PALOMITAS</span><span data-pt="A TATUAGEM">EL TATUAJE</span><span data-pt="O PÉ DORMINDO">EL PIE DORMIDO</span><span data-pt="O HEMATOMA">EL MORATÓN</span><span data-pt="OS DEDOS ENRUGADOS">LOS DEDOS ARRUGADOS</span><span data-pt="O MOSQUITO">EL MOSQUITO</span><span data-pt="COMO O VAGALUME BRILHA?">¿CÓMO BRILLA LA LUCIÉRNAGA?</span><span data-pt="A PELE ARREPIADA">LA PIEL DE GALLINA</span><span data-pt="POR QUE A CEBOLA FAZ CHORAR">POR QUÉ LLORA LA CEBOLLA</span><span data-pt="O MICRO-ONDAS">EL MICROONDAS</span><span data-pt="OUVIDOS NO AVIÃO">OÍDOS EN EL AVIÓN</span><span data-pt="POR QUE O GELO BOIA?">¿POR QUÉ FLOTA EL HIELO?</span><span data-pt="O CAMALEÃO">EL CAMALEÓN</span><span data-pt="A CASCA DE FERIDA">LA COSTRA</span><span data-pt="O SOLUÇO">EL HIPO</span><span data-pt="MENTOS E COLA">MENTOS Y COLA</span><span data-pt="O FREIO DO ELEVADOR">EL FRENO DEL ASCENSOR</span><span data-pt="O FÓSFORO">LA CERILLA</span><span data-pt="O ALTO-FALANTE">EL ALTAVOZ</span><span data-pt="O LAGARTO GECKO">EL GECKO</span><span data-pt="O RAIO">EL RAYO</span><span data-pt="A PIPOCA">LAS PALOMITAS</span><span data-pt="A TATUAGEM">EL TATUAJE</span><span data-pt="O PÉ DORMINDO">EL PIE DORMIDO</span><span data-pt="O HEMATOMA">EL MORATÓN</span><span data-pt="OS DEDOS ENRUGADOS">LOS DEDOS ARRUGADOS</span><span data-pt="O MOSQUITO">EL MOSQUITO</span></div></div>
-
-<section class="reels world" id="videos" data-bg="bg-videos" aria-label="Vídeos">
-  <p class="lvl" data-pt="FASE 1/4">NIVEL 1/4</p>
-  <h2 class="big" data-pt="Escolha um vídeo">Elige un vídeo</h2>
-  <p class="line" data-pt="Toque para ouvir a música.">Toca para oír la música.</p>
-  <div class="grid" id="grid"></div>
-  <a class="down" href="#fondos" aria-label="Bajar" data-pt-label="Descer">&#9660;</a>
-</section>
-
-<section class="fondos world" id="fondos" data-bg="bg-videos" aria-label="Fondos">
-  <p class="lvl" data-pt="FASE 2/4">NIVEL 2/4</p>
-  <h2 class="big" data-pt="Fundos grátis">Fondos gratis</h2>
-  <p class="line" data-pt="Para o seu celular, sem cadastro.">Para tu móvil, sin registro.</p>
-  <div class="fgrid"><figure class="fd"><img src="img/fondos/th-luciernaga.png" width="270" height="480" loading="lazy" alt="Fondo de pantalla: Luciérnaga"><figcaption data-pt="Vaga-lume">Luciérnaga</figcaption><a class="btn" href="img/fondos/fondo-luciernaga.png" download="vhspixel-fondo-luciernaga.png" data-goatcounter-click="fondo-ep35" data-goatcounter-title="Fondo Luciérnaga" data-pt="Baixar">Descargar</a></figure><figure class="fd"><img src="img/fondos/th-piel.png" width="270" height="480" loading="lazy" alt="Fondo de pantalla: Piel de gallina"><figcaption data-pt="Pele arrepiada">Piel de gallina</figcaption><a class="btn" href="img/fondos/fondo-piel.png" download="vhspixel-fondo-piel.png" data-goatcounter-click="fondo-ep34" data-goatcounter-title="Fondo Piel de gallina" data-pt="Baixar">Descargar</a></figure><figure class="fd"><img src="img/fondos/th-cebolla.png" width="270" height="480" loading="lazy" alt="Fondo de pantalla: Cebolla"><figcaption data-pt="Cebola">Cebolla</figcaption><a class="btn" href="img/fondos/fondo-cebolla.png" download="vhspixel-fondo-cebolla.png" data-goatcounter-click="fondo-ep33" data-goatcounter-title="Fondo Cebolla" data-pt="Baixar">Descargar</a></figure><figure class="fd"><img src="img/fondos/th-microondas.png" width="270" height="480" loading="lazy" alt="Fondo de pantalla: Microondas"><figcaption data-pt="Micro-ondas">Microondas</figcaption><a class="btn" href="img/fondos/fondo-microondas.png" download="vhspixel-fondo-microondas.png" data-goatcounter-click="fondo-ep32" data-goatcounter-title="Fondo Microondas" data-pt="Baixar">Descargar</a></figure></div>
-  <p class="fnote"><a class="btn alt" href="#encarga" data-goatcounter-click="ir-encarga" data-pt="Tem uma marca ou escola? Encomende o seu">¿Tienes una marca o escuela? Encarga el tuyo</a></p>
-</section>
-
-<section class="who world" id="encarga" data-bg="bg-encarga">
-  <p class="lvl" data-pt="FASE 3/4">NIVEL 3/4</p>
-  <h2 class="big" data-pt="Seu vídeo">Tu vídeo</h2>
-  <div class="panel">
-    <p data-pt="Para marcas, museus, escolas e apps que querem explicar algo e que as pessoas vejam até o fim.">Para marcas, museos, escuelas y apps que quieren explicar algo y que la gente lo vea hasta el final.</p>
-    <div class="steps">
-      <h3 class="sub" data-pt="Como pedir seu vídeo">Cómo pedir tu vídeo</h3>
-      <ol>
-        <li><b>1</b><div><strong data-pt="Conte o que explicar">Cuéntanos qué explicar</strong><span data-pt="Um tema, um produto ou uma ideia. Em poucas linhas.">Un tema, un producto o una idea. En pocas líneas.</span></div></li>
-        <li><b>2</b><div><strong data-pt="Respondemos com proposta">Respondemos con propuesta</strong><span data-pt="Você recebe a proposta com o que inclui e o prazo, antes de pagar nada.">Recibes la propuesta con lo que incluye y el plazo, antes de pagar nada.</span></div></li>
-        <li><b>3</b><div><strong data-pt="Roteiro e revisões">Guion y revisiones</strong><span data-pt="Você aprova o roteiro e depois revisa o vídeo.">Apruebas el guion y después revisas el vídeo.</span></div></li>
-        <li><b>4</b><div><strong data-pt="Recebe o vídeo">Recibes el vídeo</strong><span data-pt="Vertical, em 9:16, pronto para suas redes.">Vertical, en 9:16, listo para tus redes.</span></div></li>
-      </ol>
-    </div>
-    <form id="encargo" class="enc" novalidate>
-      <label><span data-pt="Nome">Nombre</span><input name="nombre" type="text" autocomplete="name" required maxlength="80"></label>
-      <label><span data-pt="E-mail">Correo</span><input name="email" type="email" autocomplete="email" required maxlength="120"></label>
-      <label><span data-pt="Organização (opcional)">Organización (opcional)</span><input name="organizacion" type="text" autocomplete="organization" maxlength="120"></label>
-      <label><span data-pt="O que você quer explicar?">¿Qué quieres explicar?</span><textarea name="mensaje" rows="4" required maxlength="3000"></textarea></label>
-      <div class="hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
-      <label class="consent"><input type="checkbox" name="consent" id="enc-consent" required>
-        <span data-pt="Aceito que a VHS Pixel use estes dados para me responder. <a href='privacidad.html#pt'>Privacidade</a>">Acepto que VHS Pixel use estos datos para responderme. <a href="privacidad.html">Privacidad</a></span></label>
-      <input type="hidden" name="idioma" value="es"><input type="hidden" name="pagina" value="">
-      <button type="submit" class="btn" data-pt="Enviar pedido">Enviar encargo</button>
-      <p class="enc-msg" role="status" aria-live="polite"></p>
-    </form>
-    <div class="enc-ok" hidden><h3 data-pt="Recebido! Respondemos em 1 dia útil a partir de contato@vhspixel.com.">¡Recibido! Te respondemos en 1 día laborable desde contato@vhspixel.com.</h3></div>
-    <div class="faq">
-      <h3 class="sub" data-pt="Perguntas frequentes">Preguntas frecuentes</h3>
-      <details><summary data-pt="Quanto demora?">¿Cuánto tarda?</summary><p data-pt="O prazo vem na proposta e conta a partir do roteiro aprovado.">El plazo viene en la propuesta y cuenta desde el guion aprobado.</p></details>
-      <details><summary data-pt="Posso pedir mudanças?">¿Puedo pedir cambios?</summary><p data-pt="Sim: o contrato inclui 2 rodadas de revisão do vídeo.">Sí: el contrato incluye 2 rondas de revisión del vídeo.</p></details>
-      <details><summary data-pt="De quem são os direitos?">¿De quién son los derechos?</summary><p data-pt="Você recebe uma licença de uso não exclusiva (por padrão, 12 meses, nos seus canais). A autoria continua sendo do estúdio.">Recibes una licencia de uso no exclusiva (por defecto, 12 meses, en tus canales). La autoría sigue siendo del estudio.</p></details>
-      <details><summary data-pt="Em que idioma?">¿En qué idioma?</summary><p data-pt="Espanhol e português.">Español y portugués.</p></details>
-    </div>
-    <p class="proof" data-pt="12.600 seguidores no TikTok · Reels de até 40 mil visualizações">12.600 seguidores en TikTok · Reels de hasta 40 mil visualizaciones</p>
+  <i class="sep" aria-hidden="true"></i>
+  <div class="pills seg" id="f-order" role="group" aria-label="Orden">
+    <button type="button" data-o="views" aria-pressed="true" data-pt="Mais vistos">Más vistos</button>
+    <button type="button" data-o="new" aria-pressed="false" data-pt="Mais novos">Más nuevos</button>
+    <button type="button" data-o="old" aria-pressed="false" data-pt="Mais antigos">Más antiguos</button>
   </div>
-  <a class="down" href="#curso" aria-label="Bajar" data-pt-label="Descer">&#9660;</a>
+  <p class="hint"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span data-pt="Toque em um vídeo para ouvir">Toca un vídeo para oírlo</span></p>
 </section>
-<section class="kit world" id="curso" data-bg="bg-curso">
-  <p class="lvl" data-pt="FASE 4/4">NIVEL 4/4</p>
-  <h2 class="big" data-pt="Aprenda a fazer vídeos assim">Aprende a hacer vídeos así</h2>
-  <p class="kit-sub" data-pt="Curso em preparação: avisamos você primeiro.">Curso en preparación: te avisamos el primero.</p>
-<div class="kit-form panel">
-<!-- Formulario MailerLite (form 49850706). No tocar clases ml-*, action, name="fields[email]", sitekey ni scripts. Añadido por nosotros: casilla de consentimiento, estilo y textos ES/PT. -->
-<div id="mlb2-49850706" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49850706">
-  <div class="ml-form-align-center ">
-    <div class="ml-form-embedWrapper embedForm">
-      <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
-        <div class="ml-form-embedContent" style="margin-bottom: 0px; "></div>
-        <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2863999/forms/206646404768073211/subscribe" data-code="" method="post" target="_blank">
-          <div class="ml-form-formContent">
-            <div class="ml-form-fieldRow ml-last-item">
-              <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
-                <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="correo@ejemplo.com" data-pt-placeholder="email@exemplo.com" autocomplete="email" required>
-              </div>
-            </div>
-          </div>
-          <label class="consent"><input type="checkbox" id="kit-consent" required>
-            <span data-pt="Aceito receber o aviso do curso e novidades da VHS Pixel. Posso cancelar quando quiser. <a href='privacidad.html#pt'>Privacidade</a>">Acepto recibir el aviso del curso y novedades de VHS Pixel. Puedo darme de baja cuando quiera. <a href="privacidad.html">Privacidad</a></span></label>
-          <div class="ml-form-recaptcha ml-validate-required">
-            <script src="https://www.google.com/recaptcha/api.js"></script>
-            <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
-          </div>
-          <input type="hidden" name="ml-submit" value="1">
-          <div class="ml-form-embedSubmit">
-            <button type="submit" class="primary btn" data-pt="Me avise">Avísame</button>
-            <button disabled="disabled" style="display: none;" type="button" class="loading btn">
-              <div class="ml-form-embedSubmitLoad"></div>
-              <span class="sr-only">Loading...</span>
-            </button>
-          </div>
-          <input type="hidden" name="anticsrf" value="true">
-        </form>
-      </div>
-      <div class="ml-form-successBody row-success" style="display: none">
-        <div class="ml-form-successContent">
-          <h4 data-pt="Pronto! Avisaremos quando abrir.">¡Listo! Te avisaremos cuando abra.</h4>
-        </div>
+
+<div class="wallbox" id="mural"><div class="wall" id="wall">
+
+  <article class="card hero" id="hero">
+    <div class="hero-top">
+      <span class="px" data-pt="CURIOSIDADES EM PIXEL ART">CIENCIA EN PIXEL ART</span>
+      <svg class="tape" viewBox="0 0 64 40" aria-hidden="true" shape-rendering="crispEdges">
+        <rect width="64" height="40" fill="#0a0e1c"/>
+        <rect x="4" y="4" width="56" height="22" fill="#f3f0e7"/>
+        <rect x="4" y="4" width="56" height="4" fill="#ff5a3c"/>
+        <rect x="14" y="12" width="36" height="11" fill="#0a0e1c"/>
+        <g class="reel"><rect x="18" y="14" width="7" height="7" fill="#f3f0e7"/><rect x="20" y="16" width="3" height="3" fill="#0a0e1c"/></g>
+        <g class="reel r2"><rect x="39" y="14" width="7" height="7" fill="#f3f0e7"/><rect x="41" y="16" width="3" height="3" fill="#0a0e1c"/></g>
+        <rect x="27" y="15" width="10" height="5" fill="#232c4a"/>
+        <rect x="12" y="30" width="40" height="10" fill="#232c4a"/>
+        <rect x="18" y="33" width="3" height="3" fill="#ffc83d"/><rect x="43" y="33" width="3" height="3" fill="#ffc83d"/>
+      </svg>
+    </div>
+    <div class="hero-main">
+      <h1 data-pt="O que ninguém vê, <em>em 16 bits.</em>">Lo que nadie ve, <em>en 16 bits.</em></h1>
+      <p class="promise" data-pt="A ciência escondida nas coisas de todo dia. Do jeito que funciona de verdade, em menos de 30 segundos.">La ciencia escondida en las cosas de todos los días. Cómo funciona de verdad, en menos de 30 segundos.</p>
+      <div class="follow">
+        <a class="main" href="https://www.instagram.com/vhs.pixel" rel="noopener"><span data-pt="Siga no Instagram">Síguenos en Instagram</span><b aria-hidden="true">→</b></a>
+        <span class="alt"><a href="https://www.tiktok.com/@vhs.pixel" rel="noopener">TikTok</a><a href="https://www.youtube.com/@vhspixel" rel="noopener">YouTube</a></span>
       </div>
     </div>
+  </article>
+
+  <article class="card num n1"><b>42.301</b><span data-pt="visualizações do reel da tatuagem no Instagram">vistas del reel del tatuaje en Instagram</span><small>Metricool · 13-12-2026</small></article>
+  <article class="card num n2"><b>41.214</b><span data-pt="visualizações do reel do mosquito no Instagram">vistas del reel del mosquito en Instagram</span><small>Metricool · 13-12-2026</small></article>
+  <article class="card num n3"><b>12.600</b><span data-pt="seguidores no TikTok @vhs.pixel">seguidores en TikTok @vhs.pixel</span><small>Metricool · 12-12-2026</small></article>
+  <article class="card num n4"><b>14</b><span data-pt="vídeos neste mural, todos públicos">vídeos en este mural, todos públicos</span><small data-pt="Episódios 14 a 35">Episodios 14 a 35</small></article>
+
+  <a class="card go g1" href="#haz"><span class="px" data-pt="PASSO A PASSO">PASO A PASO</span><strong data-pt="Quer fazer vídeos assim?">¿Quieres hacer vídeos así?</strong><span class="arrow"><span data-pt="Faça o seu">Haz el tuyo</span> <b aria-hidden="true">→</b></span></a>
+  <a class="card go g2" href="#encargos"><span class="px" data-pt="ENCOMENDAS">ENCARGOS</span><strong data-pt="Tem algo para explicar?">¿Tienes algo que explicar?</strong><span class="arrow"><span data-pt="Encomende o seu">Encarga el tuyo</span> <b aria-hidden="true">→</b></span></a>
+
+</div></div>
+
+<section class="band paper" id="por-que">
+  <div class="in">
+    <p class="px kick" data-rv data-pt="MANIFESTO">MANIFIESTO</p>
+    <h2 data-rv data-pt="A ciência já está ao seu redor. <em>Nós a tornamos visível.</em>">La ciencia ya está a tu alrededor. <em>Nosotros la hacemos visible.</em></h2>
+    <div class="cols">
+      <div data-rv><i class="dot y" aria-hidden="true"></i><h3 data-pt="Para todo mundo">Para todo el mundo</h3><p data-pt="Sem jargão e sem saber nada antes. Se você aguenta 30 segundos, entende.">Sin jerga y sin saber nada antes. Si aguantas 30 segundos, lo entiendes.</p></div>
+      <div data-rv><i class="dot g" aria-hidden="true"></i><h3 data-pt="Dentro do cotidiano">Dentro de lo cotidiano</h3><p data-pt="A cebola, o micro-ondas, o soluço. Coisas que todo mundo já viu e quase ninguém entende.">La cebolla, el microondas, el hipo. Cosas que todos han visto y casi nadie entiende.</p></div>
+      <div data-rv><i class="dot p" aria-hidden="true"></i><h3 data-pt="O que se vê é verdadeiro">Lo que se ve es verdad</h3><p data-pt="Cada número na tela vem de uma fonte. Pixel art de 16 bits e música própria para ver duas vezes.">Cada número en pantalla sale de una fuente. Pixel art de 16 bits y música propia para verlo dos veces.</p></div>
+    </div>
   </div>
-</div>
-<script>
-  function ml_webform_success_49850706() {
-    var $ = ml_jQuery || jQuery;
-    $('.ml-subscribe-form-49850706 .row-success').show();
-    $('.ml-subscribe-form-49850706 .row-form').hide();
-  }
-</script>
-<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
-<script>
-  fetch("https://assets.mailerlite.com/jsonp/2863999/forms/206646404768073211/takel")
-</script>
-</div>
 </section>
 
+<section class="band" id="como">
+  <div class="in">
+    <p class="px kick" data-rv data-pt="PROCESSO">PROCESO</p>
+    <h2 data-rv data-pt="Da pergunta ao vídeo, <em>em quatro passos.</em>">De la pregunta al vídeo, <em>en cuatro pasos.</em></h2>
+    <ol class="steps">
+      <li data-rv><b class="px">01</b><strong data-pt="Uma pergunta de todo dia">Una pregunta de todos los días</strong><span data-pt="Algo que todos já viram e quase ninguém entende.">Algo que todos han visto y casi nadie entiende.</span></li>
+      <li data-rv><b class="px">02</b><strong data-pt="Como funciona de verdade">Cómo funciona de verdad</strong><span data-pt="Pesquisamos o mecanismo e conferimos cada número.">Investigamos el mecanismo y comprobamos cada número.</span></li>
+      <li data-rv><b class="px">03</b><strong data-pt="Quadro a quadro, em 16 bits">Fotograma a fotograma, en 16 bits</strong><span data-pt="O momento invisível em pixel art, com música própria.">El momento invisible en pixel art, con música propia.</span></li>
+      <li data-rv><b class="px">04</b><strong data-pt="Um vídeo novo por dia">Un vídeo nuevo cada día</strong><span data-pt="Vertical, em 9:16, para TikTok, Reels e Shorts.">Vertical, en 9:16, para TikTok, Reels y Shorts.</span></li>
+    </ol>
+  </div>
+</section>
 
+<section class="band yellow" id="haz">
+  <div class="in split">
+    <div>
+      <p class="px kick" data-rv data-pt="PASSO A PASSO">PASO A PASO</p>
+      <h2 data-rv data-pt="Faça o seu.">Haz el tuyo.</h2>
+      <p class="lead" data-rv data-pt="O nosso método, passo a passo: de uma pergunta curiosa a um vídeo vertical com música de 16 bits.">Nuestro método, paso a paso: de una pregunta curiosa a un vídeo vertical con música de 16 bits.</p>
+      <ul class="ticks" data-rv>
+        <li data-pt="Guia em 7 capítulos, em espanhol e português">Guía en 7 capítulos, en español y portugués</li>
+        <li data-pt="Modelos de roteiro, lista de números e guia de estilo">Plantillas de pauta, lista de números y guía de estilo</li>
+        <li data-pt="1 vídeo nosso de exemplo, com o código para abrir e modificar">1 vídeo nuestro de ejemplo, con el código para abrirlo y modificarlo</li>
+      </ul>
+      <div class="cta-row" data-rv>
+        <a class="btn dark" href="/guia/"><span data-pt="Ver o guia">Ver la guía</span> <b aria-hidden="true">→</b></a>
+        <small data-pt="Em preparação. Lista de espera aberta: entrar não custa nada.">En preparación. Lista de espera abierta: apuntarte no cuesta nada.</small>
+      </div>
+    </div>
+    <ol class="tapes" aria-label="Capítulos">
+      <li data-rv><b class="px">01</b><span data-pt="Gancho">Gancho</span></li>
+      <li data-rv><b class="px">02</b><span data-pt="Ciência sem erros">Ciencia sin errores</span></li>
+      <li data-rv><b class="px">03</b><span data-pt="Estilo pixel art">Estilo pixel art</span></li>
+      <li data-rv><b class="px">04</b><span data-pt="Desenhar em código">Dibujar en código</span></li>
+      <li data-rv><b class="px">05</b><span data-pt="Animação com peso">Animación con peso</span></li>
+      <li data-rv><b class="px">06</b><span data-pt="Música de 16 bits">Música de 16 bits</span></li>
+      <li data-rv><b class="px">07</b><span data-pt="Revisão e publicação">Revisión y publicación</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="encargos">
+  <div class="in split">
+    <div>
+      <p class="px kick" data-rv data-pt="ENCOMENDAS">ENCARGOS</p>
+      <h2 data-rv data-pt="Tem algo para explicar? <em>Nós mostramos por dentro.</em>">¿Tienes algo que explicar? <em>Lo enseñamos por dentro.</em></h2>
+      <p class="lead" data-rv data-pt="Para marcas, museus, escolas e apps que querem explicar algo e que as pessoas vejam até o fim.">Para marcas, museos, escuelas y apps que quieren explicar algo y que la gente lo vea hasta el final.</p>
+      <ul class="facts" data-rv>
+        <li><b class="px">9:16</b><span data-pt="Vertical, para TikTok, Reels e Shorts">Vertical, para TikTok, Reels y Shorts</span></li>
+        <li><b class="px">16 BIT</b><span data-pt="Pixel art e música própria">Pixel art y música propia</span></li>
+        <li><b class="px">MAIL</b><span data-pt="Respondemos em 1 dia útil">Te respondemos en 1 día laborable</span></li>
+      </ul>
+    </div>
+    <div class="panel" data-rv>
+      <form id="encargo" class="enc" novalidate>
+        <label><span data-pt="Nome">Nombre</span><input name="nombre" type="text" autocomplete="name" required maxlength="80"></label>
+        <label><span data-pt="E-mail">Correo</span><input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+        <label><span data-pt="Organização (opcional)">Organización (opcional)</span><input name="organizacion" type="text" autocomplete="organization" maxlength="120"></label>
+        <label><span data-pt="O que você quer explicar?">¿Qué quieres explicar?</span><textarea name="mensaje" rows="4" required maxlength="3000"></textarea></label>
+        <div class="hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+        <label class="consent"><input type="checkbox" name="consent" required>
+          <span data-pt="Aceito que a VHS Pixel use estes dados para me responder. <a href='/privacidad.html#pt'>Privacidade</a>">Acepto que VHS Pixel use estos datos para responderme. <a href="/privacidad.html">Privacidad</a></span></label>
+        <input type="hidden" name="idioma" value="es"><input type="hidden" name="pagina" value="">
+        <button type="submit" class="btn" data-pt="Enviar pedido">Enviar encargo</button>
+        <p class="enc-msg" role="status" aria-live="polite"></p>
+      </form>
+      <div class="enc-ok" hidden><h3 data-pt="Recebido! Respondemos em 1 dia útil a partir de contato@vhspixel.com.">¡Recibido! Te respondemos en 1 día laborable desde contato@vhspixel.com.</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="band follow-band">
+  <div class="in">
+    <h2 data-rv data-pt="Um vídeo novo por dia. <em>Não perca o próximo.</em>">Un vídeo nuevo cada día. <em>No te pierdas el siguiente.</em></h2>
+    <div class="nets" data-rv>
+      <a href="https://www.instagram.com/vhs.pixel" rel="noopener">Instagram <b aria-hidden="true">→</b></a>
+      <a href="https://www.tiktok.com/@vhs.pixel" rel="noopener">TikTok <b aria-hidden="true">→</b></a>
+      <a href="https://www.youtube.com/@vhspixel" rel="noopener">YouTube <b aria-hidden="true">→</b></a>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
-  <p><a class="mail" href="mailto:contato@vhspixel.com">contato@vhspixel.com</a></p>
-  <p class="links">
-    <a href="https://www.tiktok.com/@vhs.pixel" rel="noopener">TikTok</a>
-    <a href="https://www.youtube.com/@vhspixel" rel="noopener">YouTube</a>
-    <a href="https://www.instagram.com/vhs.pixel" rel="noopener">Instagram</a>
-    <a href="guia/" data-pt="Guia">Guía</a>
-    <a href="privacidad.html" data-pt="Privacidade" data-href-pt="privacidad.html">Privacidad</a>
-  </p>
+  <div class="in">
+    <p class="word px" aria-hidden="true">VHS PIXEL</p>
+    <div class="foot">
+      <a href="mailto:contato@vhspixel.com">contato@vhspixel.com</a>
+      <p class="links">
+        <a href="https://www.tiktok.com/@vhs.pixel" rel="noopener">TikTok</a>
+        <a href="https://www.youtube.com/@vhspixel" rel="noopener">YouTube</a>
+        <a href="https://www.instagram.com/vhs.pixel" rel="noopener">Instagram</a>
+        <a href="/guia/" data-pt="Guia">Guía</a>
+        <a href="/privacidad.html" data-pt="Privacidade" data-href-pt="/privacidad.html#pt">Privacidad</a>
+      </p>
+    </div>
+  </div>
 </footer>
-<div class="sticky" id="sticky"><span data-pt="Seu vídeo em pixel art">Tu vídeo en pixel art</span><a class="btn" href="#encarga" data-goatcounter-click="ir-encarga" data-pt="Encomendar">Encargar</a></div>
-<script src="js/app.js"></script>
+<script src="home.js"></script>
 </body>
 </html>
