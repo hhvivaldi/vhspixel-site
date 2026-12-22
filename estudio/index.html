@@ -134,21 +134,19 @@ const t = k => T[lang][k];
 const DEPS = [
   ['producao', 'Produção', 'PRODUCAO', '#c99a52', '#3a2e24'], ['pauta', 'Pauta', 'PAUTA', '#3fb8a6', '#1f4e5a'],
   ['arte', 'Arte e animação', 'ARTE E ANIMACAO', '#8fbf55', '#33402a'], ['som', 'Música e som', 'MUSICA E SOM', '#e07fb0', '#432536'],
-  ['montagem', 'Final e revisão', 'FINAL E REVISAO', '#9fb1c9', '#2a3240'], ['gabinete', 'Redes', 'REDES', '#f4c152', '#3b2a22'], ['comercial', 'Comercial', 'COMERCIAL', '#6cc2a3', '#1f3a33'], ['tiktok', 'Time TikTok', 'TIME TIKTOK', '#ff5c8a', '#3a1a2a'],
+  ['montagem', 'Final e revisão', 'FINAL E REVISAO', '#9fb1c9', '#2a3240'], ['gabinete', 'Redes', 'REDES', '#f4c152', '#3b2a22'], ['comercial', 'Comercial', 'COMERCIAL', '#6cc2a3', '#1f3a33'],
   ['espectadores', 'Espectadores de teste', 'ESPECTADORES DE TESTE', '#e2574c', '#3a1d24']];
 const SALA = ['sala', 'Sala criativa', 'SALA CRIATIVA', '#b58cf0', '#2e2540'];
-/* [clave interna, nombre corto, dep, función ES, función PT]; la clave pública de fable/animador es autor/reserva */
+/* [clave interna, nombre corto, dep, función ES, función PT]; la clave pública de fable es autor */
 const ROLES = [
   ['produtor', 'Téo', 'producao', 'Producción', 'Produção'], ['diretor', 'Íris', 'producao', 'Dirección creativa', 'Direção criativa'],
   ['roteirista', 'Rafa', 'pauta', 'Guionista', 'Roteirista'], ['pesquisador-referencias', 'Nina', 'pauta', 'Investigación', 'Pesquisa'],
-  ['fable', 'Lúcio', 'arte', 'Autor del vídeo', 'Autor do vídeo'], ['animador', 'Malu', 'arte', 'Autora de reserva', 'Autora de reserva'],
+  ['fable', 'Lúcio', 'arte', 'Autor del vídeo', 'Autor do vídeo'],
   ['compositor', 'Tom', 'som', 'Música y sonido', 'Música e som'], ['finalizador', 'Davi', 'montagem', 'Finalización', 'Finalização'], ['revisor', 'Rosa', 'montagem', 'Caza de errores', 'Caçadora de erros'],
-  ['social-media', 'Gabi', 'gabinete', 'Redes sociales', 'Redes sociais'], ['comercial', 'Bruno', 'comercial', 'Comercial', 'Comercial'], ['web-produtos', 'Clara', 'comercial', 'Web y productos', 'Web e produtos'],
-  ['marketing', 'Nico', 'comercial', 'Marketing', 'Marketing'], ['cacadora-produtos', 'Paty', 'tiktok', 'Búsqueda de productos', 'Busca de produtos'],
-  ['espectador-lucas', 'Espectador', 'espectadores', 'de prueba', 'de teste'], ['espectador-marina', 'Espectadora', 'espectadores', 'de prueba', 'de teste'],
-  ['espectador-carlos', 'Espectador', 'espectadores', 'de prueba', 'de teste'], ['espectador-bia', 'Espectadora', 'espectadores', 'de prueba', 'de teste']
+  ['social-media', 'Gabi', 'gabinete', 'Redes sociales', 'Redes sociais'], ['comercial', 'Bruno', 'comercial', 'Comercial', 'Comercial'],
+  ['espectador-lucas', 'Espectador', 'espectadores', 'de prueba', 'de teste'], ['espectador-bia', 'Espectadora', 'espectadores', 'de prueba', 'de teste']
 ].map(([k, curto, dep, es, pt]) => ({ k, curto, nome: curto, dep, fn: { es, pt }, get func() { return this.fn[lang]; } }));
-const ALIAS = { autor: 'fable', reserva: 'animador' };
+const ALIAS = { autor: 'fable' };
 const EST = { Trabalhando: ['#5ec8f2', 'play'], Revisando: ['#e070c8', 'lupa'], 'Reunião': ['#b58cf0', 'fala'], Livre: ['#7bd389', ''] };
 const S = { rows: {}, ep: '', n: 0, ok: false, gerado: 0, mov: 0, err: false, parado: false };
 const $ = s => document.querySelector(s);
